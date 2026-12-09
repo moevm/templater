@@ -14,7 +14,7 @@ requires = [
     'pyramid_jinja2',
     'pyramid_debugtoolbar',
     'waitress',
-    'docxtpl',
+    'docform',
     'Jinja2',
     'python-docx',
     'secretary',

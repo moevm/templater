@@ -1,5 +1,5 @@
 import csv
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from jinja2 import Environment, Template, meta
 import argparse
 import sys

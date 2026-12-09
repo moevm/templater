@@ -1,6 +1,6 @@
 import csv
 import xlrd
-from docxtpl import DocxTemplate, RichText
+from docform import DocxTemplate, RichText
 from jinja2 import Environment, Template, meta
 from .custom_exceptions import TemplateTypeNotSupported, OutputNameTemplateSyntax
 from .custom_odt_renderer import CustomOdtRenderer
